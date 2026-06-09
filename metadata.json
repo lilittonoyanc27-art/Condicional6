@@ -1,0 +1,6 @@
+{
+  "name": "Condicional Simple իսպաներենում",
+  "description": "Իսպաներենի Condicional Simple ժամանակաձևի ուսուցման հավելված՝ տեսությամբ և 6 ինտերակտիվ խաղերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
